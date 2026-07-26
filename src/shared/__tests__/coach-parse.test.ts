@@ -31,6 +31,14 @@ describe("parseCoachOutput — happy paths", () => {
     const r = parseCoachOutput(raw, DRAFT);
     expect(r.ok).toBe(true);
   });
+
+  it("accepts an instruction up to 1000 chars", () => {
+    const r = parseCoachOutput(
+      validRaw({ nextInstructions: ["x".repeat(1000)] }),
+      DRAFT,
+    );
+    expect(r.ok).toBe(true);
+  });
 });
 
 describe("parseCoachOutput — malformed / graceful degradation", () => {

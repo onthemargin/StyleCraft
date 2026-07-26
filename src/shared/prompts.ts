@@ -1,7 +1,7 @@
 import type { CoachRequest, WriterRequest } from "./types.ts";
 import type { AuthorDef } from "./authors.ts";
 import { fenceUntrusted, oneLine } from "./untrusted.ts";
-import { MAX_INSTRUCTIONS } from "./constants.ts";
+import { MAX_INSTRUCTIONS, MAX_INSTRUCTION_LEN } from "./constants.ts";
 
 export interface PromptPair {
   system: string;
@@ -39,7 +39,7 @@ export function buildWriterPrompt(
   } else {
     lines.push(
       `An editor is helping you rewrite the passage in the voice of ${authorLabel}. Apply these specific instructions:`,
-      ...req.instructions.map((i) => `- ${oneLine(i, 140)}`),
+      ...req.instructions.map((i) => `- ${oneLine(i, MAX_INSTRUCTION_LEN)}`),
       "",
       "Your previous draft (improve it):",
       fenceUntrusted(req.currentText),

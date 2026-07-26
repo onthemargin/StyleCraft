@@ -11,7 +11,7 @@ export const MAX_INPUT_CHARS = 500;
  *  weak Writer can actually follow it (and so a hijacked Coach can't emit a
  *  prompt-sized payload). */
 export const MAX_INSTRUCTIONS = 8;
-export const MAX_INSTRUCTION_LEN = 140;
+export const MAX_INSTRUCTION_LEN = 1000;
 
 /** Critique bounds (span-anchored). */
 export const MAX_CRITIQUE_ITEMS = 6;
