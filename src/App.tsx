@@ -174,7 +174,7 @@ export function App() {
       )}
 
       <footer className="mt-auto border-t border-hair pt-4 text-[11px] text-muted">
-        Writer: Gemini 2.5 Flash-Lite · Coach: Gemini 2.5 Pro · no writing stored.
+        Writer: Gemini 3.5 Flash-Lite · Coach: Gemini 3.5 Flash · no writing stored.
       </footer>
     </div>
   );

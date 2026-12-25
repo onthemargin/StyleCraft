@@ -7,210 +7,204 @@
     {
       "iterationNumber": 1,
       "inputText": "I think it is usually a pretty good idea to try to save at least a little bit of money when you can.",
-      "outputText": "Saving some money is generally a good idea.",
+      "outputText": "It is generally wise to save at least a small amount of money whenever possible.",
       "scores": {
-        "voiceMatch": 35,
-        "diction": 40,
-        "tone": 50,
+        "voiceMatch": 60,
+        "diction": 55,
+        "tone": 65,
         "fidelity": 95,
-        "overall": 49
+        "overall": 65
       },
       "critique": [
         {
-          "span": "Saving some money",
-          "comment": "This opening is flat and lacks the aphoristic snap of Franklin's prose."
+          "span": "generally wise",
+          "comment": "Too hesitant and abstract; Franklin prefers direct, absolute maxims."
         },
         {
-          "span": "generally a good idea",
-          "comment": "Too modern and conversational. Franklin is direct and prescriptive, not suggestive."
+          "span": "small amount of money",
+          "comment": "Lacks the concrete, homely touch of Franklin's typical financial metaphors like 'penny'."
         }
       ],
       "nextInstructions": [
-        "Adopt an aphoristic or proverbial structure.",
-        "Use balanced clauses or parallel phrasing (e.g., 'A penny saved is a penny earned').",
-        "Employ simple, concrete nouns and strong, active verbs.",
-        "State the advice as a timeless truth, not a personal opinion or suggestion.",
-        "Aim for a sentence length between 12 and 20 words.",
-        "Eliminate modern conversational softeners like 'generally' or 'a good idea'."
+        "Remove hedging adverbs like 'generally' to sound more authoritative.",
+        "Use concrete, homely nouns such as 'penny' or 'pence' instead of abstract terms like 'small amount of money'.",
+        "Structure the sentence as a balanced, memorable maxim or parallel phrase.",
+        "Aim for a more direct, proverbial tone that offers practical, folksy advice."
       ],
       "metrics": {
-        "wordCount": 8,
+        "wordCount": 15,
         "sentenceCount": 1,
-        "avgSentenceLen": 8,
+        "avgSentenceLen": 15,
         "adverbCount": 1,
         "hedgeCount": 0
       },
       "regressed": false,
       "scored": true,
-      "writerMs": 1161,
-      "coachMs": 4758
+      "writerMs": 1155,
+      "coachMs": 3340
     },
     {
       "iterationNumber": 2,
-      "inputText": "Saving some money is generally a good idea.",
-      "outputText": "A prudent man saves his coin; a fool squanders his fortune.",
+      "inputText": "It is generally wise to save at least a small amount of money whenever possible.",
+      "outputText": "Take care of the pennies, and the pounds will take care of themselves; save a penny whenever you can.",
       "scores": {
-        "voiceMatch": 92,
-        "diction": 90,
-        "tone": 95,
-        "fidelity": 80,
-        "overall": 90
-      },
-      "critique": [
-        {
-          "span": "squanders his fortune",
-          "comment": "This introduces a new idea (losing a 'fortune') not present in the original, slightly reducing fidelity."
-        }
-      ],
-      "nextInstructions": [
-        "Maintain the aphoristic, balanced structure.",
-        "Use simple, concrete nouns like 'coin' or 'penny'.",
-        "Employ parallel constructions (e.g., 'A prudent man...; a fool...').",
-        "Focus on the positive action of saving, not just the negative of squandering.",
-        "Ensure the meaning stays close to the original idea of saving 'a little bit'.",
-        "Keep sentences short and declarative."
-      ],
-      "metrics": {
-        "wordCount": 11,
-        "sentenceCount": 1,
-        "avgSentenceLen": 11,
-        "adverbCount": 0,
-        "hedgeCount": 0
-      },
-      "regressed": false,
-      "scored": true,
-      "writerMs": 1273,
-      "coachMs": 4643
-    },
-    {
-      "iterationNumber": 3,
-      "inputText": "A prudent man saves his coin; a fool squanders his fortune.",
-      "outputText": "A wise man saves his penny. A fool spends his pound. Save a little now. You will have much later.",
-      "scores": {
-        "voiceMatch": 70,
-        "diction": 75,
-        "tone": 80,
-        "fidelity": 95,
-        "overall": 77
-      },
-      "critique": [
-        {
-          "span": "A wise man saves his penny. A fool spends his pound.",
-          "comment": "This is two separate sentences. Franklin would use parallelism and connect them with a semicolon or conjunction."
-        },
-        {
-          "span": "Save a little now. You will have much later.",
-          "comment": "Too choppy and simplistic. The previous draft's single, balanced sentence was more effective and aphoristic."
-        },
-        {
-          "span": "",
-          "comment": "This is an anachronism. The previous draft's 'coin' and 'fortune' were more timeless and fitting."
-        }
-      ],
-      "nextInstructions": [
-        "Combine short, choppy sentences into a single, balanced aphorism.",
-        "Use parallelism to structure your maxims (e.g., 'A prudent man saves X; a fool squanders Y').",
-        "Connect contrasting ideas with a semicolon or conjunction, not a full stop.",
-        "Choose timeless, concrete nouns like 'coin' or 'fortune' over specific, anachronistic currency like 'penny' or 'pound'.",
-        "Strive for a single, memorable sentence that encapsulates the entire idea.",
-        "Avoid breaking a single thought into multiple, simplistic sentences."
-      ],
-      "metrics": {
-        "wordCount": 20,
-        "sentenceCount": 4,
-        "avgSentenceLen": 5,
-        "adverbCount": 0,
-        "hedgeCount": 1
-      },
-      "regressed": true,
-      "scored": true,
-      "writerMs": 1309,
-      "coachMs": 5402
-    },
-    {
-      "iterationNumber": 4,
-      "inputText": "A wise man saves his penny. A fool spends his pound. Save a little now. You will have much later.",
-      "outputText": "A prudent man hoards his coin; a spendthrift dissipates his fortune, for a little saved today becomes much hereafter.",
-      "scores": {
-        "voiceMatch": 85,
-        "diction": 88,
+        "voiceMatch": 88,
+        "diction": 85,
         "tone": 90,
-        "fidelity": 95,
-        "overall": 88
+        "fidelity": 80,
+        "overall": 86
       },
       "critique": [
         {
-          "span": "dissipates his fortune",
-          "comment": "Slightly too ornate. 'Fortune' feels grander than the typical Franklin scale of pennies and pounds."
+          "span": "Take care of the pennies, and the pounds will take care of themselves",
+          "comment": "This is a well-known British proverb, though highly fitting in style."
         },
         {
-          "span": "becomes much hereafter",
-          "comment": "A bit abstract. Franklin often prefers more concrete outcomes or simpler phrasing like 'grows great'."
+          "span": "save a penny whenever you can",
+          "comment": "Slightly redundant after the first clause; could be more aphoristic."
         }
       ],
       "nextInstructions": [
-        "Use balanced, parallel clauses (e.g., 'A penny saved is a penny earned').",
-        "Employ simple, concrete nouns (e.g., 'penny', 'shilling', 'purse').",
-        "Construct short, memorable maxims or aphorisms.",
-        "Maintain a practical, advisory tone.",
-        "Connect actions directly to their future consequences.",
-        "Avoid overly ornate or abstract language; favor plain speech.",
-        "Aim for an average sentence length of around 14-20 words."
+        "Maintain the practical, aphoristic quality of the current draft.",
+        "Avoid repeating the same advice twice in one sentence.",
+        "Keep the sentence length short and balanced, around 14 words.",
+        "Use concrete, homely nouns like 'penny' or 'pence' to ground the advice.",
+        "Ensure the maxim feels original to Franklin's style rather than a direct British import."
       ],
       "metrics": {
         "wordCount": 19,
         "sentenceCount": 1,
         "avgSentenceLen": 19,
         "adverbCount": 0,
-        "hedgeCount": 1
+        "hedgeCount": 0
       },
       "regressed": false,
       "scored": true,
-      "writerMs": 1268,
-      "coachMs": 4965
+      "writerMs": 1154,
+      "coachMs": 1979
     },
     {
-      "iterationNumber": 5,
-      "inputText": "A prudent man hoards his coin; a spendthrift dissipates his fortune, for a little saved today becomes much hereafter.",
-      "outputText": "A wise man keeps his shillings; a fool spends his pounds. For a farthing put aside now is a pound gained later.",
+      "iterationNumber": 3,
+      "inputText": "Take care of the pennies, and the pounds will take care of themselves; save a penny whenever you can.",
+      "outputText": "A penny saved in time will grow to a pound through steady diligence.",
       "scores": {
-        "voiceMatch": 92,
-        "diction": 94,
-        "tone": 95,
-        "fidelity": 95,
-        "overall": 94
+        "voiceMatch": 82,
+        "diction": 80,
+        "tone": 85,
+        "fidelity": 75,
+        "overall": 81
       },
       "critique": [
         {
-          "span": "A wise man keeps his shillings; a fool spends his pounds.",
-          "comment": "Excellent parallel structure and aphoristic quality. Captures the voice perfectly."
+          "span": "in time",
+          "comment": "Slightly awkward phrasing; lacks the natural flow of Franklin's typical aphorisms."
         },
         {
-          "span": "a farthing put aside now is a pound gained later",
-          "comment": "Strong, concrete imagery and a clear, practical maxim. Well done."
+          "span": "steady diligence",
+          "comment": "A bit too abstract compared to Franklin's concrete, homely imagery."
         }
       ],
       "nextInstructions": [
-        "Maintain the use of parallel structures and balanced maxims.",
-        "Continue using concrete, everyday nouns (shillings, pounds, farthings).",
-        "Keep sentences concise and declarative.",
-        "Ensure the core message remains practical and offers clear advice.",
-        "The current voice is nearly perfect. Focus on consistency in future rewrites."
+        "Simplify the vocabulary to use more concrete, everyday nouns.",
+        "Ensure the aphorism sounds like a natural, traditional proverb.",
+        "Keep the sentence structure balanced and parallel.",
+        "Avoid abstract concepts like 'steady diligence' in favor of practical actions.",
+        "Maintain the target sentence length of around 14 words."
       ],
       "metrics": {
-        "wordCount": 22,
-        "sentenceCount": 2,
-        "avgSentenceLen": 11,
+        "wordCount": 13,
+        "sentenceCount": 1,
+        "avgSentenceLen": 13,
+        "adverbCount": 0,
+        "hedgeCount": 0
+      },
+      "regressed": true,
+      "scored": true,
+      "writerMs": 1389,
+      "coachMs": 1895
+    },
+    {
+      "iterationNumber": 4,
+      "inputText": "Take care of the pennies, and the pounds will take care of themselves; save a penny whenever you can.",
+      "outputText": "Look after the small coins, and the heavy purse will soon look after itself.",
+      "scores": {
+        "voiceMatch": 92,
+        "diction": 90,
+        "tone": 92,
+        "fidelity": 85,
+        "overall": 90
+      },
+      "critique": [
+        {
+          "span": "heavy purse",
+          "comment": "Slightly more poetic than Franklin's typical concrete, plain-spoken style."
+        },
+        {
+          "span": "look after itself",
+          "comment": "A bit repetitive after 'Look after the small coins'."
+        }
+      ],
+      "nextInstructions": [
+        "Maintain the excellent aphoristic structure and balanced rhythm.",
+        "Use more direct, homely nouns instead of slightly poetic phrasing like 'heavy purse'.",
+        "Avoid repeating the verb phrase 'look after' in both halves of the maxim.",
+        "Keep the sentence length close to the ideal 14 words.",
+        "Ensure the practical advice remains concrete and immediately useful."
+      ],
+      "metrics": {
+        "wordCount": 14,
+        "sentenceCount": 1,
+        "avgSentenceLen": 14,
         "adverbCount": 0,
         "hedgeCount": 0
       },
       "regressed": false,
       "scored": true,
-      "writerMs": 1358,
-      "coachMs": 4458
+      "writerMs": 1183,
+      "coachMs": 2424
+    },
+    {
+      "iterationNumber": 5,
+      "inputText": "Look after the small coins, and the heavy purse will soon look after itself.",
+      "outputText": "Take care of small pennies, and your leather bag will soon take care of itself.",
+      "scores": {
+        "voiceMatch": 95,
+        "diction": 94,
+        "tone": 95,
+        "fidelity": 88,
+        "overall": 94
+      },
+      "critique": [
+        {
+          "span": "small pennies",
+          "comment": "Slightly redundant; 'pennies' alone or 'small pence' fits the period better."
+        },
+        {
+          "span": "leather bag",
+          "comment": "A bit unusual for the era; 'purse' or 'pocket' is more typical of Franklin."
+        }
+      ],
+      "nextInstructions": [
+        "Replace 'small pennies' with 'pence' or 'pennies' to avoid redundancy.",
+        "Change 'leather bag' to 'purse' or 'pocket' for a more authentic 18th-century idiom.",
+        "Maintain the excellent aphoristic structure and balanced parallel clauses.",
+        "Keep the sentence length under 15 words.",
+        "Ensure the tone remains practical, homely, and direct."
+      ],
+      "metrics": {
+        "wordCount": 15,
+        "sentenceCount": 1,
+        "avgSentenceLen": 15,
+        "adverbCount": 0,
+        "hedgeCount": 0
+      },
+      "regressed": false,
+      "scored": true,
+      "writerMs": 1241,
+      "coachMs": 2124
     }
   ],
   "winnerIndex": 4,
-  "generatedAt": "2026-07-13T00:18:19.303Z",
+  "generatedAt": "2026-12-25T22:45:09.566Z",
   "simulated": false
 }

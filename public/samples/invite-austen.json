@@ -7,231 +7,202 @@
     {
       "iterationNumber": 1,
       "inputText": "You should come to dinner on Friday. It will be fun and there will be a lot of people there.",
-      "outputText": "I'd like you to come to dinner on Friday. It promises to be a fun evening with many people attending.",
+      "outputText": "Join us for dinner on Friday; it will be a fun evening with a large gathering of people.",
       "scores": {
-        "voiceMatch": 35,
+        "voiceMatch": 45,
         "diction": 40,
-        "tone": 45,
+        "tone": 42,
         "fidelity": 95,
-        "overall": 48
+        "overall": 50
       },
       "critique": [
         {
-          "span": "I'd like you to",
-          "comment": "This is too direct and modern. Austen's invitations are more formal and indirect."
+          "span": "Join us for dinner",
+          "comment": "Too direct and modern; lacks Austen's polished, indirect social formality."
         },
         {
           "span": "fun evening",
-          "comment": "The word 'fun' is anachronistic and lacks the specific, refined vocabulary Austen would use."
-        },
-        {
-          "span": "many people attending",
-          "comment": "This phrasing is plain and lacks the characteristic elegance of the target voice."
+          "comment": "The word 'fun' is too casual and modern for Austen's refined register."
         }
       ],
       "nextInstructions": [
-        "Adopt a more formal and indirect tone for the invitation.",
-        "Use longer, more complex sentences with balanced clauses, aiming for an average of 20-25 words.",
-        "Replace modern, simple words like 'fun' with more descriptive and period-appropriate vocabulary, such as 'agreeable' or 'diverting'.",
-        "Employ understatement and a degree of polite reserve.",
-        "Structure the invitation as a formal expression of a desire for the person's company.",
-        "Refer to the gathering not just as 'dinner' but perhaps as a 'party' or 'engagement'."
+        "Frame the invitation with an epigrammatic generalization about social gatherings or obligations.",
+        "Replace 'fun' with a period-appropriate term like 'agreeable', 'amusement', or 'pleasure'.",
+        "Use balanced, multi-clause sentences with a semicolon to link related thoughts formally.",
+        "Adopt a tone of dry, deadpan irony regarding the prospect of a large crowd.",
+        "Avoid direct imperatives like 'Join us' in favor of more polite, passive, or conditional phrasing."
       ],
       "metrics": {
-        "wordCount": 20,
-        "sentenceCount": 2,
-        "avgSentenceLen": 10,
+        "wordCount": 18,
+        "sentenceCount": 1,
+        "avgSentenceLen": 18,
         "adverbCount": 0,
         "hedgeCount": 0
       },
       "regressed": false,
       "scored": true,
-      "writerMs": 1240,
-      "coachMs": 4888
+      "writerMs": 1364,
+      "coachMs": 3744
     },
     {
       "iterationNumber": 2,
-      "inputText": "I'd like you to come to dinner on Friday. It promises to be a fun evening with many people attending.",
-      "outputText": "It would afford me the greatest pleasure if you would consent to join us for an engagement on Friday evening, where I trust a diverting assembly of acquaintances will ensure a most agreeable time.",
+      "inputText": "Join us for dinner on Friday; it will be a fun evening with a large gathering of people.",
+      "outputText": "Large assemblies are universally acknowledged to possess a wearisome charm; one might therefore anticipate a considerable company at dinner on Friday, which should afford an evening of undeniable amusement if your presence could be secured.",
       "scores": {
-        "voiceMatch": 68,
-        "diction": 72,
-        "tone": 70,
-        "fidelity": 95,
+        "voiceMatch": 85,
+        "diction": 80,
+        "tone": 82,
+        "fidelity": 78,
+        "overall": 82
+      },
+      "critique": [
+        {
+          "span": "universally acknowledged to possess a wearisome charm",
+          "comment": "A bit too close to a direct parody of the famous Pride and Prejudice opening."
+        },
+        {
+          "span": "which should afford an evening of undeniable amusement",
+          "comment": "Slightly convoluted syntax; Austen's balance is usually cleaner and more direct."
+        }
+      ],
+      "nextInstructions": [
+        "Avoid direct parodies of famous opening lines like 'universally acknowledged'.",
+        "Maintain the balanced, dryly ironic tone without over-complicating the sentence structure.",
+        "Keep the sentence length around 24 words to match Austen's typical rhythm.",
+        "Ensure the invitation remains polite but formal, using understated irony rather than heavy sarcasm."
+      ],
+      "metrics": {
+        "wordCount": 35,
+        "sentenceCount": 1,
+        "avgSentenceLen": 35,
+        "adverbCount": 1,
+        "hedgeCount": 0
+      },
+      "regressed": false,
+      "scored": true,
+      "writerMs": 1418,
+      "coachMs": 2449
+    },
+    {
+      "iterationNumber": 3,
+      "inputText": "Large assemblies are universally acknowledged to possess a wearisome charm; one might therefore anticipate a considerable company at dinner on Friday, which should afford an evening of undeniable amusement if your presence could be secured.",
+      "outputText": "Since a large and lively company is expected to assemble for dinner on Friday, your agreeable presence would afford us a very tolerable amusement.",
+      "scores": {
+        "voiceMatch": 72,
+        "diction": 70,
+        "tone": 68,
+        "fidelity": 85,
+        "overall": 73
+      },
+      "critique": [
+        {
+          "span": "very tolerable amusement",
+          "comment": "Lacks the sharp, dry irony of Austen; feels slightly clumsy and overly polite."
+        },
+        {
+          "span": "agreeable presence",
+          "comment": "A bit too conventional and lacking in Austen's characteristic epigrammatic wit."
+        }
+      ],
+      "nextInstructions": [
+        "Incorporate a touch of dry, deadpan irony regarding social obligations or the nature of large gatherings.",
+        "Use balanced clauses or antithesis to structure the sentence more formally.",
+        "Elevate the diction to sound more poised and less like a direct, polite invitation.",
+        "Keep the sentence length around 24 words while maintaining the polished formality of the target author."
+      ],
+      "metrics": {
+        "wordCount": 24,
+        "sentenceCount": 1,
+        "avgSentenceLen": 24,
+        "adverbCount": 1,
+        "hedgeCount": 1
+      },
+      "regressed": true,
+      "scored": true,
+      "writerMs": 1360,
+      "coachMs": 2349
+    },
+    {
+      "iterationNumber": 4,
+      "inputText": "Large assemblies are universally acknowledged to possess a wearisome charm; one might therefore anticipate a considerable company at dinner on Friday, which should afford an evening of undeniable amusement if your presence could be secured.",
+      "outputText": "Should large assemblies fortunately possess any real amusement, Friday’s dinner party promises much, provided your agreeable company might properly be secured to endure it.",
+      "scores": {
+        "voiceMatch": 78,
+        "diction": 74,
+        "tone": 76,
+        "fidelity": 85,
+        "overall": 77
+      },
+      "critique": [
+        {
+          "span": "Should large assemblies fortunately possess",
+          "comment": "The inversion feels slightly strained and lacks the effortless, balanced irony of Austen's typical openings."
+        },
+        {
+          "span": "to endure it",
+          "comment": "A bit too heavy-handed in its cynicism; Austen's irony is usually more subtly understated."
+        }
+      ],
+      "nextInstructions": [
+        "Restore the balanced, declarative sentence structure typical of Austen's epigrammatic style.",
+        "Avoid awkward inversions like 'Should large assemblies fortunately possess' in favor of direct, poised assertions.",
+        "Soften the irony of 'endure it' to something more dryly polite, such as enduring the crowd rather than the event itself.",
+        "Maintain the target sentence length of approximately 24 words.",
+        "Ensure the invitation's original warmth is not entirely lost beneath the layer of social satire."
+      ],
+      "metrics": {
+        "wordCount": 25,
+        "sentenceCount": 1,
+        "avgSentenceLen": 25,
+        "adverbCount": 2,
+        "hedgeCount": 0
+      },
+      "regressed": true,
+      "scored": true,
+      "writerMs": 1307,
+      "coachMs": 2381
+    },
+    {
+      "iterationNumber": 5,
+      "inputText": "Large assemblies are universally acknowledged to possess a wearisome charm; one might therefore anticipate a considerable company at dinner on Friday, which should afford an evening of undeniable amusement if your presence could be secured.",
+      "outputText": "Large assemblies invariably offer a wearisome charm, yet Friday's dinner promises a delightful evening of amusement, provided we have the pleasure of your much-desired company.",
+      "scores": {
+        "voiceMatch": 72,
+        "diction": 70,
+        "tone": 74,
+        "fidelity": 85,
         "overall": 74
       },
       "critique": [
         {
-          "span": "afford me the greatest pleasure",
-          "comment": "A touch too effusive. Austen's warmth is more restrained and often shown through action or dry wit."
+          "span": "much-desired company",
+          "comment": "Too earnest and gushing; lacks Austen's characteristic dry, measured restraint."
         },
         {
-          "span": "a diverting assembly of acquaintances",
-          "comment": "This phrasing feels slightly more convoluted than Austen's typical elegant precision. It over-explains the 'fun'."
-        },
-        {
-          "span": "ensure a most agreeable time",
-          "comment": "The word 'ensure' sounds like a modern guarantee. Austen would imply the agreeableness, not promise it."
+          "span": "delightful evening of amusement",
+          "comment": "Slightly cliché and lacks the sharp, ironic edge of the previous draft."
         }
       ],
       "nextInstructions": [
-        "Adopt a more restrained and poised tone; avoid effusive declarations of pleasure.",
-        "Use balanced clauses and parallelism to structure your sentences.",
-        "Aim for a sentence length between 20 and 35 words.",
-        "Choose words that are precise and elegant, but not overly ornate or convoluted.",
-        "Incorporate a subtle, dry wit or understated observation.",
-        "Express the invitation directly, but with formal politeness (e.g., 'We should be very happy to see you...').",
-        "Imply the enjoyment of the evening rather than stating it as a guarantee.",
-        "Refer to the gathering simply, such as 'a small party' or 'our party'."
+        "Restore the dry, ironic distance of the previous draft's opening clause.",
+        "Avoid earnest, pleading phrases like 'much-desired company' in favor of polite, formal understatement.",
+        "Maintain the balanced, multi-clause sentence structure with a semicolon rather than a simple comma splice.",
+        "Keep the sentence length around 24 words while preserving the deadpan, epigrammatic tone."
       ],
       "metrics": {
-        "wordCount": 34,
+        "wordCount": 25,
         "sentenceCount": 1,
-        "avgSentenceLen": 34,
+        "avgSentenceLen": 25,
         "adverbCount": 1,
         "hedgeCount": 0
       },
-      "regressed": false,
+      "regressed": true,
       "scored": true,
-      "writerMs": 1272,
-      "coachMs": 6733
-    },
-    {
-      "iterationNumber": 3,
-      "inputText": "It would afford me the greatest pleasure if you would consent to join us for an engagement on Friday evening, where I trust a diverting assembly of acquaintances will ensure a most agreeable time.",
-      "outputText": "We should be most happy if you would favour our small party with your company on Friday evening, where a selection of acquaintances may perhaps afford you some amusement.",
-      "scores": {
-        "voiceMatch": 82,
-        "diction": 85,
-        "tone": 88,
-        "fidelity": 95,
-        "overall": 86
-      },
-      "critique": [
-        {
-          "span": "favour our small party with your company",
-          "comment": "Slightly over-elaborate phrasing. Austen is more direct, though still formal."
-        },
-        {
-          "span": "a selection of acquaintances",
-          "comment": "A touch clinical. 'A pleasant company' or similar might feel more natural."
-        },
-        {
-          "span": "may perhaps afford you some amusement",
-          "comment": "The double hedge ('may perhaps') is a bit much. One is sufficient for the ironic understatement."
-        }
-      ],
-      "nextInstructions": [
-        "Refine sentence structure for greater balance and parallelism.",
-        "Maintain formal diction but avoid overly elaborate constructions; aim for poised directness.",
-        "Employ understated irony and gentle wit, often through a single, well-placed hedge or qualifier.",
-        "Use precise, often Latinate, vocabulary (e.g., 'amusement,' 'company,' 'acquaintances').",
-        "Construct sentences around 20-30 words long.",
-        "Ensure the tone is one of polite, formal invitation, with a hint of dry observation.",
-        "Avoid gushing or overly effusive language."
-      ],
-      "metrics": {
-        "wordCount": 29,
-        "sentenceCount": 1,
-        "avgSentenceLen": 29,
-        "adverbCount": 0,
-        "hedgeCount": 1
-      },
-      "regressed": false,
-      "scored": true,
-      "writerMs": 1842,
-      "coachMs": 5703
-    },
-    {
-      "iterationNumber": 4,
-      "inputText": "We should be most happy if you would favour our small party with your company on Friday evening, where a selection of acquaintances may perhaps afford you some amusement.",
-      "outputText": "It would afford us considerable pleasure were you to join our small assembly on Friday evening, where a tolerable collection of acquaintances might perhaps provide some degree of diversion.",
-      "scores": {
-        "voiceMatch": 88,
-        "diction": 90,
-        "tone": 92,
-        "fidelity": 95,
-        "overall": 90
-      },
-      "critique": [
-        {
-          "span": "tolerable collection of acquaintances",
-          "comment": "This phrasing is excellent, but 'tolerable' pushes the irony slightly harder than your usual deadpan delivery."
-        },
-        {
-          "span": "provide some degree of diversion",
-          "comment": "A touch more circumlocution than necessary. 'Afford some diversion' would be more direct and Austen-like."
-        }
-      ],
-      "nextInstructions": [
-        "Maintain the balanced, formal sentence structure.",
-        "Employ precise, refined diction. 'Afford' and 'diversion' are good examples.",
-        "Use understatement and irony, but ensure it remains subtle and deadpan.",
-        "Construct sentences with balanced clauses, often using a subordinate clause to add detail or qualification.",
-        "Continue to use formal address and phrasing, such as 'were you to join'.",
-        "Aim for an average sentence length of around 24 words, avoiding excessive length or brevity.",
-        "Preserve the core meaning of the original text without adding or omitting significant information."
-      ],
-      "metrics": {
-        "wordCount": 29,
-        "sentenceCount": 1,
-        "avgSentenceLen": 29,
-        "adverbCount": 1,
-        "hedgeCount": 1
-      },
-      "regressed": false,
-      "scored": true,
-      "writerMs": 1496,
-      "coachMs": 5209
-    },
-    {
-      "iterationNumber": 5,
-      "inputText": "It would afford us considerable pleasure were you to join our small assembly on Friday evening, where a tolerable collection of acquaintances might perhaps provide some degree of diversion.",
-      "outputText": "It would afford us considerable pleasure were you to join our small assembly on Friday evening, where a tolerable collection of acquaintances might perhaps provide some degree of diversion.",
-      "scores": {
-        "voiceMatch": 95,
-        "diction": 96,
-        "tone": 98,
-        "fidelity": 95,
-        "overall": 96
-      },
-      "critique": [
-        {
-          "span": "a tolerable collection of acquaintances",
-          "comment": "This phrasing is a masterclass in Austen's particular brand of understated, ironic social commentary."
-        },
-        {
-          "span": "might perhaps provide some degree of diversion",
-          "comment": "The layered hedging here perfectly captures the polite, non-committal tone of a formal invitation."
-        },
-        {
-          "span": "were you to join our small assembly",
-          "comment": "Excellent use of the subjunctive mood and formal vocabulary ('assembly') for a polished, period-appropriate feel."
-        }
-      ],
-      "nextInstructions": [
-        "Maintain the use of balanced clauses and formal sentence structures, such as inversions ('were you to join').",
-        "Continue to employ refined, polysyllabic diction ('considerable', 'diversion', 'acquaintances').",
-        "Use understatement and hedging ('tolerable', 'perhaps', 'some degree') to convey dry, ironic wit.",
-        "When generalizing, adopt an epigrammatic, confident tone.",
-        "Ensure sentence length averages around 20-30 words, avoiding modern brevity.",
-        "Preserve the core meaning of the original text with high fidelity.",
-        "Employ the subjunctive mood for formal requests or hypotheticals."
-      ],
-      "metrics": {
-        "wordCount": 29,
-        "sentenceCount": 1,
-        "avgSentenceLen": 29,
-        "adverbCount": 1,
-        "hedgeCount": 1
-      },
-      "regressed": false,
-      "scored": true,
-      "writerMs": 2070,
-      "coachMs": 6215
+      "writerMs": 1304,
+      "coachMs": 2254
     }
   ],
-  "winnerIndex": 4,
-  "generatedAt": "2026-07-13T00:17:48.706Z",
+  "winnerIndex": 1,
+  "generatedAt": "2026-12-25T22:44:51.682Z",
   "simulated": false
 }

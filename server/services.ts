@@ -2,6 +2,7 @@
 // Ported request-body shape from onframe/clawnicle generateContent usage.
 
 import { createVertexClient, resolveProject, type VertexClient } from "./vertex.ts";
+import { DEFAULT_LOCATION, DEFAULT_WRITER_MODEL, DEFAULT_COACH_MODEL } from "./models.ts";
 import { buildWriterPrompt, buildCoachPrompt } from "../src/shared/prompts.ts";
 import { parseCoachOutput } from "../src/shared/coach-parse.ts";
 import { getAuthor } from "../src/shared/authors.ts";
@@ -12,9 +13,9 @@ import type {
   WriterRequest,
 } from "../src/shared/types.ts";
 
-const LOCATION = process.env.VERTEX_LOCATION ?? "us-central1";
-const WRITER_MODEL = process.env.WRITER_MODEL ?? "gemini-2.5-flash-lite";
-const COACH_MODEL = process.env.COACH_MODEL ?? "gemini-2.5-pro";
+const LOCATION = process.env.VERTEX_LOCATION ?? DEFAULT_LOCATION;
+const WRITER_MODEL = process.env.WRITER_MODEL ?? DEFAULT_WRITER_MODEL;
+const COACH_MODEL = process.env.COACH_MODEL ?? DEFAULT_COACH_MODEL;
 
 let clientsPromise: Promise<{ writer: VertexClient; coach: VertexClient }> | null =
   null;
@@ -52,14 +53,15 @@ export async function runWriter(
     generationConfig: {
       temperature: 0.7,
       topP: 0.95,
-      maxOutputTokens: 512,
+      // Thinking tokens count against this cap; the rewrite itself is short.
+      maxOutputTokens: 1024,
     },
   });
   return text.trim();
 }
 
 /**
- * Real Coach: strong model, temperature 0, thinking capped for latency,
+ * Real Coach: stronger model, temperature 0, low thinking level for latency,
  * structured JSON via responseSchema. Returns a CoachResult (never throws for a
  * scoring/parse failure — carries ok:false so the loop can continue, F18).
  */
@@ -75,13 +77,14 @@ export async function runCoach(
       contents: [{ role: "user", ...part(user) }],
       generationConfig: {
         temperature: 0,
-        // Roomy enough that verbose critique + a low thinking budget never
-        // truncate the JSON (truncation = a scoring failure, seen in the spike).
-        maxOutputTokens: 2048,
+        // Thinking tokens count against this cap, so keep it roomy: a truncated
+        // JSON is a scoring failure (seen in the spike).
+        maxOutputTokens: 4096,
         responseMimeType: "application/json",
         responseSchema: COACH_RESPONSE_SCHEMA_GEMINI,
-        // Cap Gemini 2.5 Pro "thinking" low (Pro rejects 0) to keep latency down.
-        thinkingConfig: { thinkingBudget: 128 },
+        // Keep thinking low for latency. Gemini 3+ takes a level; the old
+        // thinkingBudget is deprecated there and can 400.
+        thinkingConfig: { thinkingLevel: "LOW" },
       },
     });
     raw = res.text;

@@ -4,8 +4,8 @@
 
 StyleCraft demonstrates *evaluation-driven iterative improvement* (hill climbing) with two cloud models:
 
-- **Writer** — a small, fast model (`gemini-2.5-flash-lite`). Rewrites your text in a chosen public-domain author's voice. **The same model runs every iteration; its weights never change.**
-- **Coach** — a stronger model (`gemini-2.5-pro`). Scores how close the rewrite came to that voice and returns concrete instructions for the next pass. **It never rewrites.**
+- **Writer** — a small, fast model (`gemini-3.5-flash-lite`). Rewrites your text in a chosen public-domain author's voice. **The same model runs every iteration; its weights never change.**
+- **Coach** — a stronger model (`gemini-3.5-flash`). Scores how close the rewrite came to that voice and returns concrete instructions for the next pass. **It never rewrites.**
 
 Across 5 fixed iterations, the Coach's feedback accumulates into the instructions handed to the fixed Writer, and the author-match score climbs (`45 → 61 → 72 → 80 → 87`). Nothing is retrained — the system improves purely by feeding better instructions to the same weak model. That's the hill climb.
 

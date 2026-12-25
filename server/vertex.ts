@@ -58,6 +58,15 @@ export interface VertexClientOptions {
   timeoutMs?: number;
 }
 
+const SAFE_NAME = /^[a-z0-9][a-z0-9._-]{0,62}$/i;
+
+function safeName(field: string, value: string): string {
+  if (typeof value !== "string" || !SAFE_NAME.test(value)) {
+    throw new Error(`createVertexClient: invalid ${field}`);
+  }
+  return value;
+}
+
 /** A thin generateContent client. Callers build the request body
  *  (contents / systemInstruction / generationConfig). */
 export function createVertexClient({
@@ -72,7 +81,13 @@ export function createVertexClient({
   if (!location) throw new Error("createVertexClient: location is required");
   if (!model) throw new Error("createVertexClient: model is required");
 
-  const url = `https://${location}-aiplatform.googleapis.com/v1/projects/${project}/locations/${location}/publishers/google/models/${model}:generateContent`;
+  // These are interpolated into the request URL, so keep them to plain names.
+  const p = safeName("project", project);
+  const l = safeName("location", location);
+  const m = safeName("model", model);
+  // The global endpoint has no region prefix on its host.
+  const host = l === "global" ? "aiplatform.googleapis.com" : `${l}-aiplatform.googleapis.com`;
+  const url = `https://${host}/v1/projects/${p}/locations/${l}/publishers/google/models/${m}:generateContent`;
 
   async function generate(body: unknown): Promise<VertexResult> {
     const token = await getAccessToken();

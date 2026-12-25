@@ -1,4 +1,5 @@
 import express from "express";
+import { DEFAULT_WRITER_MODEL, DEFAULT_COACH_MODEL } from "./models.ts";
 import type { Request, Response } from "express";
 import { writerRequestSchema, coachRequestSchema } from "../src/shared/schema.ts";
 import { mockWriterRewrite } from "../src/shared/mock/writer.ts";
@@ -23,8 +24,8 @@ router.get("/health", (_req: Request, res: Response) => {
     ok: true,
     service: "stylecraft-api",
     mock: MOCK,
-    writerModel: process.env.WRITER_MODEL ?? "gemini-2.5-flash-lite",
-    coachModel: process.env.COACH_MODEL ?? "gemini-2.5-pro",
+    writerModel: process.env.WRITER_MODEL ?? DEFAULT_WRITER_MODEL,
+    coachModel: process.env.COACH_MODEL ?? DEFAULT_COACH_MODEL,
   });
 });
 
